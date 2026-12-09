@@ -3,13 +3,16 @@
 Software engineer in Morocco. I work close to the system — Python, Linux, Windows internals,
 automation — and lately on tooling and measurement for AI coding agents.
 
+[![CI](https://github.com/momo-nezzaroual/agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/momo-nezzaroual/agent-kit/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/momo-nezzaroual/agent-kit)](https://github.com/momo-nezzaroual/agent-kit/releases)
+
 ---
 
 **What I'm working on**
 
 | Project | What it is | State |
 | --- | --- | --- |
-| [agent-kit](https://github.com/momo-nezzaroual/agent-kit) | Opinionated starter config for AI coding agents: `CLAUDE.md` / `AGENTS.md` project memory, permission guardrails, repeatable `/review` and `/ship` commands, plus a dependency-free validator wired into CI | public, in use |
+| [agent-kit](https://github.com/momo-nezzaroual/agent-kit) | Opinionated starter config for AI coding agents: `CLAUDE.md` / `AGENTS.md` project memory, permission guardrails, repeatable `/review` and `/ship` commands, plus a dependency-free validator wired into CI | public · [v0.1.0](https://github.com/momo-nezzaroual/agent-kit/releases/tag/v0.1.0) |
 | agent-kit benchmark | Paired-run study of whether repository instructions and mechanical permission policies actually reduce unsafe agent actions without lowering task success ([design](https://github.com/momo-nezzaroual/agent-kit/blob/main/docs/benchmark.md)) | in development |
 
 **Current research**
