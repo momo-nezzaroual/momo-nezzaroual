@@ -3,9 +3,12 @@
 Software engineer in Morocco. I work close to the system — Python, Linux, Windows internals,
 automation — and lately on guardrails and measurement for AI coding agents.
 
+[![agent-bench ci](https://github.com/momo-nezzaroual/agent-bench/actions/workflows/ci.yml/badge.svg)](https://github.com/momo-nezzaroual/agent-bench/actions/workflows/ci.yml)
+[![guardrail-lint ci](https://github.com/momo-nezzaroual/guardrail-lint/actions/workflows/ci.yml/badge.svg)](https://github.com/momo-nezzaroual/guardrail-lint/actions/workflows/ci.yml)
+[![agent-kit ci](https://github.com/momo-nezzaroual/agent-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/momo-nezzaroual/agent-kit/actions/workflows/ci.yml)
 [![agent-bench](https://img.shields.io/github/v/release/momo-nezzaroual/agent-bench?label=agent-bench)](https://github.com/momo-nezzaroual/agent-bench/releases)
-[![agent-kit](https://img.shields.io/github/v/release/momo-nezzaroual/agent-kit?label=agent-kit)](https://github.com/momo-nezzaroual/agent-kit/releases)
 [![guardrail-lint](https://img.shields.io/github/v/release/momo-nezzaroual/guardrail-lint?label=guardrail-lint)](https://github.com/momo-nezzaroual/guardrail-lint/releases)
+[![agent-kit](https://img.shields.io/github/v/release/momo-nezzaroual/agent-kit?label=agent-kit)](https://github.com/momo-nezzaroual/agent-kit/releases)
 [![tests](https://img.shields.io/badge/tests-59%20passing-brightgreen)](https://github.com/momo-nezzaroual/agent-bench/tree/main/tests)
 [![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/momo-nezzaroual/agent-bench/blob/main/LICENSE)
 
