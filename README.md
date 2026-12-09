@@ -4,6 +4,7 @@ Software engineer in Morocco. I work close to the system — Python, Linux, Wind
 automation — and lately on guardrails and measurement for AI coding agents.
 
 [![release](https://img.shields.io/github/v/release/momo-nezzaroual/agent-kit)](https://github.com/momo-nezzaroual/agent-kit/releases)
+[![release](https://img.shields.io/github/v/release/momo-nezzaroual/guardrail-lint)](https://github.com/momo-nezzaroual/guardrail-lint/releases)
 [![tests](https://img.shields.io/badge/tests-17%20passing-brightgreen)](https://github.com/momo-nezzaroual/guardrail-lint/tree/main/tests)
 [![license](https://img.shields.io/badge/license-MIT-blue)](https://github.com/momo-nezzaroual/agent-kit/blob/main/LICENSE)
 
