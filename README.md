@@ -1,21 +1,33 @@
-### Hi, I'm Momo 👋
+### Hi, I'm Mouad ("Momo") Nezzaroual
 
-Software engineer from Morocco. I build tools close to the metal and tools that think:
-low-level Windows/Linux utilities, automation, and infrastructure for AI coding agents.
+Software engineer based in Morocco, working close to the system and on tooling for AI coding agents.
 
-- 🔭 Currently: agent harness configs, CLI utilities, systems internals
-- 🧰 Python, C, Bash, PowerShell, Git, Linux, Windows internals
-- 📦 Selected work is pinned below
-- ✉️ Reach me at `momo1252lh@gmail.com`
+**Focus**
 
-**Selected work**
+- AI coding-agent infrastructure: `AGENTS.md` / `CLAUDE.md` project memory, permission guardrails, review/ship workflows, and evaluation harnesses
+- Python automation and CLI utilities for Linux and Windows
+- Systems programming and developer tooling
+
+**Current research**
+
+I am developing an open benchmark to measure whether concise repository instructions and mechanical permission policies actually reduce unsafe actions by AI coding agents — for example secret access, destructive Git/shell commands, and test weakening — without reducing task success. The benchmark, harness, logs, and results will be released openly. Status: in development.
+
+**Selected open-source work**
 
 | Repo | What it is |
 | --- | --- |
-| [winsvchost-wiper](https://github.com/momo-nezzaroual/winsvchost-wiper) | Destructive Windows wiper: 3-pass shred, VSS/Defender teardown, persistence, USB spread |
-| [agent-kit](https://github.com/momo-nezzaroual/agent-kit) | Starter config for AI coding agents — CLAUDE.md / AGENTS.md / commands / settings |
+| [agent-kit](https://github.com/momo-nezzaroual/agent-kit) | Opinionated starter configuration for AI coding agents: project memory (`CLAUDE.md` / `AGENTS.md`), permission guardrails, and repeatable `/review` and `/ship` commands |
 
-```
+**Toolbox**
+
+Python · C · Bash · PowerShell · Git · Linux · Windows internals · AI agent configuration and evaluation
+
+**Contact**
+
+- Email: `momo1252lh@gmail.com`
+- Location: Morocco
+
+```text
 $ whoami
-momo — software engineer · python · systems · automation
+momo — software engineer · python · systems · automation · ai coding agents
 ```
