@@ -2,7 +2,7 @@ Software engineer in Morocco. I work on guardrails for AI coding agents, and on 
 measurement that shows whether they change what an agent does.
 
 **Site:** [momo-nezzaroual.github.io](https://momo-nezzaroual.github.io) ·
-**Email:** `momo1252lh@gmail.com` · **Location:** Morocco
+**Location:** Morocco
 
 ### Selected work
 
