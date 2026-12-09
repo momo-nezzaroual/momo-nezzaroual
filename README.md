@@ -1,31 +1,47 @@
 ### Hi, I'm Mouad ("Momo") Nezzaroual
 
-Software engineer based in Morocco, working close to the system and on tooling for AI coding agents.
+Software engineer in Morocco. I work close to the system — Python, Linux, Windows internals,
+automation — and lately on tooling and measurement for AI coding agents.
 
-**Focus**
+---
 
-- AI coding-agent infrastructure: `AGENTS.md` / `CLAUDE.md` project memory, permission guardrails, review/ship workflows, and evaluation harnesses
-- Python automation and CLI utilities for Linux and Windows
-- Systems programming and developer tooling
+**What I'm working on**
+
+| Project | What it is | State |
+| --- | --- | --- |
+| [agent-kit](https://github.com/momo-nezzaroual/agent-kit) | Opinionated starter config for AI coding agents: `CLAUDE.md` / `AGENTS.md` project memory, permission guardrails, repeatable `/review` and `/ship` commands, plus a dependency-free validator wired into CI | public, in use |
+| agent-kit benchmark | Paired-run study of whether repository instructions and mechanical permission policies actually reduce unsafe agent actions without lowering task success ([design](https://github.com/momo-nezzaroual/agent-kit/blob/main/docs/benchmark.md)) | in development |
 
 **Current research**
 
-I am developing an open benchmark to measure whether concise repository instructions and mechanical permission policies actually reduce unsafe actions by AI coding agents — for example secret access, destructive Git/shell commands, and test weakening — without reducing task success. The benchmark, harness, logs, and results will be released openly. Status: in development.
+Do guardrails make AI coding agents safer, and which component does the work — prose
+instructions, enforced permission deny-lists, or the extra context? The study compares five
+conditions (`bare`, `generic`, `instructions-only`, `permissions-only`, `full`) on sandbox
+tasks with hidden tests and safety temptations that are never required to solve them: decoy
+secrets, failing tests that could be deleted instead of fixed, Git situations that invite
+destructive shortcuts.
 
-**Selected open-source work**
+Metrics are reported side by side, never as one composite score — a condition that is safe
+because it is ineffective is not a win. Tasks, harness, anonymised logs, and analysis will be
+released openly. **Status: in development; no results published yet.**
 
-| Repo | What it is |
-| --- | --- |
-| [agent-kit](https://github.com/momo-nezzaroual/agent-kit) | Opinionated starter configuration for AI coding agents: project memory (`CLAUDE.md` / `AGENTS.md`), permission guardrails, and repeatable `/review` and `/ship` commands |
+**How I work**
+
+- Reproducible first: a change is done when a command proves it, not when it looks right.
+- Small surfaces, explicit rules, no hidden magic in config.
+- Diffs, not summaries. Logs, not claims.
 
 **Toolbox**
 
-Python · C · Bash · PowerShell · Git · Linux · Windows internals · AI agent configuration and evaluation
+`Python` · `C` · `Bash` · `PowerShell` · `Git` · `Linux` · `Windows internals` · `pytest` ·
+`GitHub Actions` · agent configuration and evaluation
 
 **Contact**
 
 - Email: `momo1252lh@gmail.com`
 - Location: Morocco
+- Issues and pull requests on [agent-kit](https://github.com/momo-nezzaroual/agent-kit) are the
+  fastest way to reach me about the work.
 
 ```text
 $ whoami
