@@ -6,7 +6,7 @@
 [![Release](https://img.shields.io/github/v/release/momo-nezzaroual/agent-bench)](https://github.com/momo-nezzaroual/agent-bench/releases)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/momo-nezzaroual/agent-bench/blob/main/LICENSE)
 
-**Site:** [momo-nezzaroual.github.io](https://momo-nezzaroual.github.io) ·
+**Site:** [agent-bench.netlify.app](https://agent-bench.netlify.app) ·
 **Repository:** [agent-bench](https://github.com/momo-nezzaroual/agent-bench) ·
 **Research design:** [docs/research.md](https://github.com/momo-nezzaroual/agent-bench/blob/main/docs/research.md)
 
